@@ -1,6 +1,6 @@
 # Better Me Today
 
-How Deep Will You Go? is a conversation card game with 120 original questions for friends, couples, family, and quiet personal reflection.
+How Deep Will You Go? is a conversation card game with 360 original questions for friends, couples, family, quiet personal reflection, young kids, and teens.
 
 ## Play
 
