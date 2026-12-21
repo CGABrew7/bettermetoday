@@ -1,19 +1,12 @@
-# Better Me Today
+# bettermetoday.com
 
-How Deep Will You Go? is a conversation card game with 360 original questions for friends, couples, family, quiet personal reflection, young kids, and teens.
+Landing page, Privacy Policy, and Support pages for the Better Me Today iPhone app.
 
-## Play
+This is a static site. Run `npm run build` to copy the pages into `dist/`, then deploy the contents of `dist/`.
 
-```bash
-npm install
-npm run dev
-```
+- `/` landing page
+- `/privacy` Privacy Policy (`privacy/index.html` and `privacy.html`)
+- `/support` Support and FAQ (`support/index.html` and `support.html`)
+- `vercel.json` enables clean URLs so `/privacy` and `/support` resolve
 
-Open the local URL, choose a mode and depth, then pass the phone. Swipe or use the controls to move through the deck. Flip a card when the room wants to go one layer deeper. In Deep Solo, take a quiet minute and keep an optional private note on the card back. Share can copy a link, copy the question, or save a card image.
-
-## Build
-
-```bash
-npm run build
-npm run preview
-```
+The previous conversation card game remains in git history at commit bd716cd.
